@@ -32,11 +32,7 @@ WaffleBear는 파일 드라이브, 실시간 채팅, 협업 워크스페이스, 
 - 구독 결제와 저장소 용량 플랜
 - 예외 처리와 모니터링
 
-### 필요한 이미지
-
-- 프로젝트 전체 기능 맵
-- 메인 화면 또는 서비스 랜딩 화면
-- 로그인 이후 홈 화면
+![Image](https://github.com/user-attachments/assets/3cfe1135-3daf-4edd-9969-cde84ccad908)
 
 ## 2. 보안 및 인증
 
