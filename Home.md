@@ -1,8 +1,4 @@
 Welcome to the be24-3rd-ShakeShackFile-In-N-Out-File wiki!
-# WaffleBear 프로젝트 위키 초안
-
-이 문서는 현재 WaffleBear 백엔드 프로젝트 기준으로 정리한 위키 초안입니다.  
-각 섹션은 `기능 설명 -> 핵심 흐름 -> 관련 컴포넌트 -> 필요한 이미지` 순서로 읽을 수 있게 구성했습니다.
 
 ## 목차
 
