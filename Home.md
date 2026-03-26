@@ -74,22 +74,6 @@ WaffleBear는 파일 드라이브, 실시간 채팅, 협업 워크스페이스, 
 5. 운영 환경에서 헬스체크와 검증 요청을 수행합니다.
 6. 장애 시 로그와 모니터링 대시보드로 원인을 확인합니다.
 
-### 현재 프로젝트 기준으로 함께 적으면 좋은 내용
-
-- Spring Boot 3.x, Java 17 기반 빌드
-- Gradle 기반 의존성 관리
-- nGrinder로 주요 API에 대한 부하/성능 검증 가능
-- 배포 후에는 로그인, 파일 업로드, 채팅, 워크스페이스, 결제 흐름을 smoke test로 점검
-
-### 필요한 이미지
-
-- CI/CD 파이프라인 다이어그램
-- 빌드 성공 화면
-- 배포 후 헬스체크 화면
-- nGrinder 실행 결과 요약 화면
-
-> 참고: 저장소에 별도의 GitHub Actions 워크플로 파일이 보이지 않는다면, 이 섹션은 실제 운영 방식에 맞춰 업데이트하면 됩니다.
-
 
 
 ## 6. 실시간 채팅
@@ -113,13 +97,6 @@ WebSocket과 SSE가 함께 사용되어 실시간 상태 갱신이 이뤄집니�
 - `src/main/java/com/example/WaffleBear/config/sse/SseController.java`
 - `src/main/java/com/example/WaffleBear/config/sse/SseService.java`
 
-### 필요한 이미지
-
-- 채팅방 리스트 화면
-- 채팅방 생성 팝업
-- 사용자 초대 화면
-- 실시간 메시지 화면
-- 읽음 표시가 보이는 채팅 화면
 
 ## 7. 실시간 협업 워크 스페이스
 
@@ -142,25 +119,6 @@ WebSocket과 SSE가 함께 사용되어 실시간 상태 갱신이 이뤄집니�
 - `src/main/java/com/example/WaffleBear/workspace/asset/WorkspaceAssetService.java`
 - `src/main/java/com/example/WaffleBear/config/sse/SseService.java`
 
-### 현재 프로젝트 기준으로 적으면 좋은 포인트
-
-- `POST /workspace/save`
-- `GET /workspace/read/{idx}`
-- `GET /workspace/by-uuid/{uuid}`
-- `POST /workspace/isShared/{idx}`
-- `GET /workspace/loadRole/{idx}`
-- `POST /workspace/saveRole/{idx}`
-- `POST /workspace/invite`
-- 워크스페이스 자산 업로드/삭제/드라이브 저장
-
-### 필요한 이미지
-
-- 워크스페이스 목록 화면
-- 워크스페이스 편집 화면
-- UUID 기반 접근 화면
-- 공개/비공개 설정 화면
-- 역할 편집 화면
-- 워크스페이스 자산 업로드 화면
 
 ## 8. 구독 결제
 
@@ -182,20 +140,7 @@ WebSocket과 SSE가 함께 사용되어 실시간 상태 갱신이 이뤄집니�
 - `src/main/java/com/example/WaffleBear/config/PortoneConfig.java`
 - `src/main/java/com/example/WaffleBear/file/service/StoragePlanService.java`
 
-### 현재 프로젝트에서 다루기 좋은 포인트
 
-- 주문 생성
-- 결제 검증
-- 플랜 만료일
-- 저장 용량 증가
-- 사용자별 플랜 상태
-
-### 필요한 이미지
-
-- 상품/플랜 선택 화면
-- 결제 진행 화면
-- 결제 완료 결과 화면
-- 구독 상태가 반영된 저장소 용량 화면
 
 ## 9. 모니터링 및 Exception 설정
 
@@ -216,18 +161,6 @@ WebSocket과 SSE가 함께 사용되어 실시간 상태 갱신이 이뤄집니�
 - `src/main/java/com/example/WaffleBear/administrator/StorageAnalyticsService.java`
 - `src/main/java/com/example/WaffleBear/administrator/AdministratorController.java`
 
-### 문서에 넣으면 좋은 이미지
-
-- 예외 응답 JSON 예시
-- 관리자 저장소 분석 화면
-- Actuator health 화면
-- tracing/monitoring 대시보드 화면
-
-### 권장 문구
-
-- "입력값 검증 실패 시 통일된 에러 응답을 반환합니다."
-- "서비스 오류는 전역 예외 처리기로 수집합니다."
-- "운영자는 저장소 사용량과 자산 사용량을 대시보드에서 확인합니다."
 
 ## 10. 기타
 
@@ -249,16 +182,3 @@ WebSocket과 SSE가 함께 사용되어 실시간 상태 갱신이 이뤄집니�
 - `src/main/java/com/example/WaffleBear/config/SwaggerConfig.java`
 - `src/main/java/com/example/WaffleBear/legup/*`
 
-### 필요한 이미지
-
-- 이메일 인증 화면
-- 프로필 설정 화면
-- Swagger UI 화면
-- 부가 기능 화면 또는 데모 캡처
-
-## 문서 작성 팁
-
-- 각 섹션은 `개요 -> 핵심 흐름 -> 주요 컴포넌트 -> 이미지` 순서로 통일하면 읽기 쉽습니다.
-- 이미지가 없을 때는 `TODO: 로그인 화면 캡처`, `TODO: 대시보드 캡처`처럼 자리만 잡아두면 나중에 채우기 편합니다.
-- API 중심 설명은 엔드포인트 이름을 그대로 쓰면 유지보수가 쉽습니다.
-- 운영 문서는 사용자 화면 캡처와 서버 구성 캡처를 함께 넣으면 이해가 빨라집니다.
