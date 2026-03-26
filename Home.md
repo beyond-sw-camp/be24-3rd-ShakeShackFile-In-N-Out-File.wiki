@@ -53,13 +53,6 @@ WaffleBear는 파일 드라이브, 실시간 채팅, 협업 워크스페이스, 
 - `src/main/java/com/example/WaffleBear/config/SecurityConfig.java`
 - `src/main/java/com/example/WaffleBear/utils/JwtUtil.java`
 
-### 문서에 넣으면 좋은 이미지
-
-- 로그인 요청/응답 예시
-- 브라우저 개발자 도구의 Authorization 헤더 캡처
-- refresh 쿠키가 저장된 화면
-- `SecurityConfig`에서 허용 경로와 보호 경로를 보여주는 설정 캡처
-
 ## 3. 파이프 라인
 
 이 섹션은 코드 배포와 검증 흐름을 설명하는 곳입니다.  
